@@ -1,8 +1,18 @@
 ﻿<Solution>
-  <Project Path="Unity.TestTools.CodeCoverage.Editor.csproj" />
+  <Project Path="Unity.Addressables.DocExampleCode.Editor.Tests.csproj" />
+  <Project Path="Unity.ScriptableBuildPipeline.Editor.csproj" />
+  <Project Path="Unity.Addressables.Editor.csproj" />
+  <Project Path="Unity.AutoGroupGenerator.Editor.csproj" />
   <Project Path="Unity.VisualStudio.Editor.csproj" />
-  <Project Path="Unity.Settings.Editor.csproj" />
   <Project Path="Unity.TestTools.CodeCoverage.Editor.OpenCover.Model.csproj" />
-  <Project Path="Unity.TestTools.CodeCoverage.Editor.OpenCover.Mono.Reflection.csproj" />
+  <Project Path="Unity.ResourceManager.csproj" />
+  <Project Path="Unity.TestTools.CodeCoverage.Editor.csproj" />
   <Project Path="com.lmby.potatolib.csproj" />
+  <Project Path="Unity.TestTools.CodeCoverage.Editor.OpenCover.Mono.Reflection.csproj" />
+  <Project Path="Unity.Addressables.csproj" />
+  <Project Path="com.lmby.potatolib.Editor.csproj" />
+  <Project Path="Unity.Settings.Editor.csproj" />
+  <Project Path="Unity.Profiling.Core.csproj" />
+  <Project Path="Unity.ScriptableBuildPipeline.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
 </Solution>

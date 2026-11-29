@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: DataBase
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: DataBase
+  m_GUID: d9a2097e4a79355419815e29f6399c71
+  m_SerializeEntries:
+  - m_GUID: 3757b3c48fe838f4283d5599de4db097
+    m_Address: Assets/AssetBundles/DataBase
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - DataBase
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: de7528283292a2d459fed23398e6d571, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: d910bcc85e312f648a4bd3be9c7e25be, type: 2}
+    - {fileID: 11400000, guid: 48631d7cd7252cc4294904ccffb7a3d9, type: 2}
