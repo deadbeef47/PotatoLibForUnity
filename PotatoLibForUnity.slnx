@@ -4,4 +4,5 @@
   <Project Path="Unity.Settings.Editor.csproj" />
   <Project Path="Unity.TestTools.CodeCoverage.Editor.OpenCover.Model.csproj" />
   <Project Path="Unity.TestTools.CodeCoverage.Editor.OpenCover.Mono.Reflection.csproj" />
+  <Project Path="com.lmby.potatolib.csproj" />
 </Solution>

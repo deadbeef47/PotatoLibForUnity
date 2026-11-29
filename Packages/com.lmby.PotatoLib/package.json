@@ -1,0 +1,20 @@
+{
+    "name": "com.lmby.potatolib",
+    "version": "0.0.0",
+    "displayName": "PotatoLibForUnity",
+    "description": "PotatoLib for Unity.",
+    "unity": "6000.3",
+    "unityRelease": "",
+    "documentationUrl": "",
+    "changelogUrl": "",
+    "licensesUrl": "",    
+    "dependencies": {
+        "jp.hadashikick.vcontainer": "1.19.0"
+    },
+    "keywords": [],
+    "author": {
+        "name": "lmby",
+        "email": "",
+        "url": ""
+    }
+}
