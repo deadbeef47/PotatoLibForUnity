@@ -6,11 +6,8 @@ namespace PotatoLib.MasterData
     public class TestMaster : MasterBase<TestMasterRecord> { }
 
     [System.Serializable]
-    public class TestMasterRecord : IMasterRecordBase
+    public class TestMasterRecord : RecordBase
     {
-        [field: SerializeField]
-        public int Id { get; private set; } = 0;
-
         [field: SerializeField]
         public string Memo { get; private set; } = string.Empty;
     }

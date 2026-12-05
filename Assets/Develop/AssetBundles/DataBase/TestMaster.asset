@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a33aa2e4eb6c6d645ab81232666294d5, type: 3}
   m_Name: TestMaster
   m_EditorClassIdentifier: Assembly-CSharp::PotatoLib.MasterData.TestMaster
-  <Datas>k__BackingField:
-  - <Id>k__BackingField: 1
-    <Memo>k__BackingField: a
-  - <Id>k__BackingField: 2
-    <Memo>k__BackingField: b
-  - <Id>k__BackingField: 3
-    <Memo>k__BackingField: c
+  mContainer:
+  - <ID>k__BackingField: 1
+    <Memo>k__BackingField: "json\u30C6\u30B9\u30C81"
+  - <ID>k__BackingField: 2
+    <Memo>k__BackingField: "json\u30C6\u30B9\u30C82"
+  - <ID>k__BackingField: 3
+    <Memo>k__BackingField: "json\u30C6\u30B9\u30C83"

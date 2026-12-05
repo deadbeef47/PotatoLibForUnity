@@ -6,11 +6,8 @@ namespace PotatoLib.MasterData
     public class Template : MasterBase<TemplateRecord> { }
 
     [System.Serializable]
-    public class TemplateRecord : IMasterRecordBase
+    public class TemplateRecord : RecordBase
     {
-        [field: SerializeField]
-        public int Id { get; private set; } = 0;
-
         [field: SerializeField]
         public string Memo { get; private set; } = string.Empty;
     }

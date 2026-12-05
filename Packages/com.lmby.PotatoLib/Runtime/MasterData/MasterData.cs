@@ -21,8 +21,8 @@ namespace PotatoLib.MasterData
 
         public bool IsSetuped { get; private set; } = false;
 
-        private Dictionary<string, IMasterBase> mMasterDataContainer = new();
-        public IReadOnlyDictionary<string, IMasterBase> MasterDataContainer => mMasterDataContainer;
+        private Dictionary<string, MasterBase> mMasterDataContainer = new();
+        public IReadOnlyDictionary<string, MasterBase> MasterDataContainer => mMasterDataContainer;
 
         private MasterDataConfiguration mMasterDataConfiguration = null;
         public MasterDataConfiguration MasterDataConfiguration
@@ -41,9 +41,9 @@ namespace PotatoLib.MasterData
 
             await Addressables.InitializeAsync().Task;
 
-            var assets = await Addressables.LoadAssetsAsync<ScriptableObject>(MasterDataConfiguration.AddressableLabel).Task;
+            var assets = await Addressables.LoadAssetsAsync<MasterBase>(MasterDataConfiguration.AddressableLabel).Task;
             foreach (var asset in assets)
-                if (!mMasterDataContainer.TryAdd(asset.name, (IMasterBase)asset))
+                if (!mMasterDataContainer.TryAdd(asset.name, asset))
                     Debug.Log($"Failed to add MasterData: {asset.name}");
 
             IsSetuped = true;

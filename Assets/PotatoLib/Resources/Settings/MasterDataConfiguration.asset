@@ -15,3 +15,4 @@ MonoBehaviour:
   AutoSetup: 1
   AddressableLabel: DataBase
   CSVAssetPath: Assets/Develop/CSV/MasterData
+  JsonAssetPath: Assets/Develop/Json/MasterData

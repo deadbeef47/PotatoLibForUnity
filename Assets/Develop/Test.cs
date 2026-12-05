@@ -14,7 +14,7 @@ public class Test : MonoBehaviour
 
         var testMaster = (master as TestMaster);
 
-        foreach (var record in testMaster.Datas)
-            Debug.Log($"id({record.Id}), memo({record.Memo})");
+        foreach (var record in testMaster.Records)
+            Debug.Log($"id({record.ID}), memo({record.Memo})");
     }
 }
